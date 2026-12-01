@@ -3531,6 +3531,52 @@
       "key_factors": [],
       "reasoning": "Bearish view with partial alignment between contrarian Client signal and institutional money. Low conviction due to weak signals or conflicting data points.",
       "recorded_at": "2026-11-27T23:39:04.690120"
+    },
+    {
+      "date": "30 NOV 2026",
+      "market_view": "STRONG_BULLISH",
+      "confidence": "LOW",
+      "participants": {
+        "Client": {
+          "stance": "BEARISH",
+          "fut_net": -23015,
+          "options_net": -572513,
+          "magnitude": 23015,
+          "weight": 0.77,
+          "options_confirm": true,
+          "contrarian_view": "BULLISH"
+        },
+        "DII": {
+          "stance": "NEUTRAL",
+          "fut_net": 1155,
+          "options_net": -3669,
+          "magnitude": 1155,
+          "weight": 0.04,
+          "options_confirm": true
+        },
+        "FII": {
+          "stance": "BULLISH",
+          "fut_net": 6253,
+          "options_net": 201056,
+          "magnitude": 6253,
+          "weight": 0.21,
+          "options_confirm": true
+        },
+        "Pro": {
+          "stance": "BULLISH",
+          "fut_net": 15607,
+          "options_net": 375126,
+          "magnitude": 15607,
+          "weight": 0.52,
+          "options_confirm": true
+        }
+      },
+      "key_factors": [
+        "Clients heavily bearish (-23,015 contracts) \u2192 Strong contrarian bullish signal",
+        "Pro strongly bullish (+15,607 contracts) with options confirmation"
+      ],
+      "reasoning": "Strong Bullish view based on strong alignment between contrarian Client positioning and smart money (FII+Pro). Low conviction due to weak signals or conflicting data points.",
+      "recorded_at": "2026-12-01T05:59:57.402307"
     }
   ],
   "metadata": {
