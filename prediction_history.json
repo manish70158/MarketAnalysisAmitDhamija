@@ -3706,6 +3706,49 @@
       "key_factors": [],
       "reasoning": "Strong Bullish view based on strong alignment between contrarian Client positioning and smart money (FII+Pro). Low conviction due to weak signals or conflicting data points.",
       "recorded_at": "2026-12-04T22:40:58.379594"
+    },
+    {
+      "date": "07 DEC 2026",
+      "market_view": "NEUTRAL",
+      "confidence": "LOW",
+      "participants": {
+        "Client": {
+          "stance": "NEUTRAL",
+          "fut_net": -2579,
+          "options_net": 7461,
+          "magnitude": 2579,
+          "weight": 0.09,
+          "options_confirm": false,
+          "contrarian_view": "NEUTRAL"
+        },
+        "DII": {
+          "stance": "NEUTRAL",
+          "fut_net": -433,
+          "options_net": -1685,
+          "magnitude": 433,
+          "weight": 0.01,
+          "options_confirm": true
+        },
+        "FII": {
+          "stance": "NEUTRAL",
+          "fut_net": 388,
+          "options_net": -5435,
+          "magnitude": 388,
+          "weight": 0.01,
+          "options_confirm": false
+        },
+        "Pro": {
+          "stance": "NEUTRAL",
+          "fut_net": 2624,
+          "options_net": -342,
+          "magnitude": 2624,
+          "weight": 0.09,
+          "options_confirm": true
+        }
+      },
+      "key_factors": [],
+      "reasoning": "Neutral view due to mixed signals or lack of clear directional positioning. Low conviction due to weak signals or conflicting data points.",
+      "recorded_at": "2026-12-08T04:33:17.424140"
     }
   ],
   "metadata": {
