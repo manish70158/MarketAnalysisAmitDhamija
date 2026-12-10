@@ -3792,6 +3792,49 @@
       "key_factors": [],
       "reasoning": "Neutral view due to mixed signals or lack of clear directional positioning. Low conviction due to weak signals or conflicting data points.",
       "recorded_at": "2026-12-09T01:24:28.390857"
+    },
+    {
+      "date": "09 DEC 2026",
+      "market_view": "NEUTRAL",
+      "confidence": "LOW",
+      "participants": {
+        "Client": {
+          "stance": "NEUTRAL",
+          "fut_net": 1055,
+          "options_net": 62389,
+          "magnitude": 1055,
+          "weight": 0.04,
+          "options_confirm": false,
+          "contrarian_view": "NEUTRAL"
+        },
+        "DII": {
+          "stance": "NEUTRAL",
+          "fut_net": -1341,
+          "options_net": -2868,
+          "magnitude": 1341,
+          "weight": 0.04,
+          "options_confirm": true
+        },
+        "FII": {
+          "stance": "NEUTRAL",
+          "fut_net": -1028,
+          "options_net": -58026,
+          "magnitude": 1028,
+          "weight": 0.03,
+          "options_confirm": false
+        },
+        "Pro": {
+          "stance": "NEUTRAL",
+          "fut_net": 1314,
+          "options_net": -1495,
+          "magnitude": 1314,
+          "weight": 0.04,
+          "options_confirm": true
+        }
+      },
+      "key_factors": [],
+      "reasoning": "Neutral view due to mixed signals or lack of clear directional positioning. Low conviction due to weak signals or conflicting data points.",
+      "recorded_at": "2026-12-10T05:52:48.088338"
     }
   ],
   "metadata": {
