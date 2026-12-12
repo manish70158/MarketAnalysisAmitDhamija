@@ -3878,6 +3878,49 @@
       "key_factors": [],
       "reasoning": "Bearish view with partial alignment between contrarian Client signal and institutional money. Low conviction due to weak signals or conflicting data points.",
       "recorded_at": "2026-12-11T07:45:00.058669"
+    },
+    {
+      "date": "11 DEC 2026",
+      "market_view": "NEUTRAL",
+      "confidence": "LOW",
+      "participants": {
+        "Client": {
+          "stance": "NEUTRAL",
+          "fut_net": -4682,
+          "options_net": -482791,
+          "magnitude": 4682,
+          "weight": 0.16,
+          "options_confirm": false,
+          "contrarian_view": "NEUTRAL"
+        },
+        "DII": {
+          "stance": "NEUTRAL",
+          "fut_net": -4314,
+          "options_net": -1352,
+          "magnitude": 4314,
+          "weight": 0.14,
+          "options_confirm": true
+        },
+        "FII": {
+          "stance": "NEUTRAL",
+          "fut_net": 1953,
+          "options_net": 172170,
+          "magnitude": 1953,
+          "weight": 0.07,
+          "options_confirm": false
+        },
+        "Pro": {
+          "stance": "BULLISH",
+          "fut_net": 7043,
+          "options_net": 311973,
+          "magnitude": 7043,
+          "weight": 0.23,
+          "options_confirm": true
+        }
+      },
+      "key_factors": [],
+      "reasoning": "Neutral view due to mixed signals or lack of clear directional positioning. Low conviction due to weak signals or conflicting data points.",
+      "recorded_at": "2026-12-12T07:48:04.618960"
     }
   ],
   "metadata": {
