@@ -1,42 +1,42 @@
 {
-  "date": "21 DEC 2026",
-  "market_view": "BEARISH",
+  "date": "22 DEC 2026",
+  "market_view": "NEUTRAL",
   "confidence": "LOW",
   "participants": {
     "Client": {
       "stance": "BULLISH",
-      "fut_net": 13440,
-      "options_net": 375862,
-      "magnitude": 13440,
-      "weight": 0.45,
-      "options_confirm": true,
+      "fut_net": 8285,
+      "options_net": -137682,
+      "magnitude": 8285,
+      "weight": 0.28,
+      "options_confirm": false,
       "contrarian_view": "BEARISH"
     },
     "DII": {
       "stance": "NEUTRAL",
-      "fut_net": -3829,
-      "options_net": 1879,
-      "magnitude": 3829,
-      "weight": 0.13,
+      "fut_net": -4656,
+      "options_net": 1185,
+      "magnitude": 4656,
+      "weight": 0.16,
       "options_confirm": true
     },
     "FII": {
-      "stance": "BEARISH",
-      "fut_net": -5144,
-      "options_net": -174061,
-      "magnitude": 5144,
-      "weight": 0.17,
-      "options_confirm": true
+      "stance": "NEUTRAL",
+      "fut_net": -4581,
+      "options_net": 17493,
+      "magnitude": 4581,
+      "weight": 0.15,
+      "options_confirm": false
     },
     "Pro": {
       "stance": "NEUTRAL",
-      "fut_net": -4467,
-      "options_net": -203681,
-      "magnitude": 4467,
-      "weight": 0.15,
+      "fut_net": 952,
+      "options_net": 119004,
+      "magnitude": 952,
+      "weight": 0.03,
       "options_confirm": false
     }
   },
   "key_factors": [],
-  "reasoning": "Bearish view with partial alignment between contrarian Client signal and institutional money. Low conviction due to weak signals or conflicting data points."
+  "reasoning": "Neutral view due to mixed signals or lack of clear directional positioning. Low conviction due to weak signals or conflicting data points."
 }
