@@ -1,42 +1,44 @@
 {
-  "date": "28 DEC 2026",
-  "market_view": "NEUTRAL",
-  "confidence": "LOW",
+  "date": "29 DEC 2026",
+  "market_view": "BULLISH",
+  "confidence": "MEDIUM",
   "participants": {
     "Client": {
-      "stance": "NEUTRAL",
-      "fut_net": -1497,
-      "options_net": -394401,
-      "magnitude": 1497,
-      "weight": 0.05,
+      "stance": "BEARISH",
+      "fut_net": -9987,
+      "options_net": 153148,
+      "magnitude": 9987,
+      "weight": 0.33,
       "options_confirm": false,
-      "contrarian_view": "NEUTRAL"
+      "contrarian_view": "BULLISH"
     },
     "DII": {
-      "stance": "NEUTRAL",
-      "fut_net": 567,
-      "options_net": -7320,
-      "magnitude": 567,
-      "weight": 0.02,
+      "stance": "BEARISH",
+      "fut_net": -7185,
+      "options_net": 5596,
+      "magnitude": 7185,
+      "weight": 0.24,
       "options_confirm": false
     },
     "FII": {
-      "stance": "NEUTRAL",
-      "fut_net": -4746,
-      "options_net": 186570,
-      "magnitude": 4746,
-      "weight": 0.16,
+      "stance": "BULLISH",
+      "fut_net": 30786,
+      "options_net": -81226,
+      "magnitude": 30786,
+      "weight": 1.0,
       "options_confirm": false
     },
     "Pro": {
-      "stance": "BULLISH",
-      "fut_net": 5676,
-      "options_net": 215150,
-      "magnitude": 5676,
-      "weight": 0.19,
+      "stance": "BEARISH",
+      "fut_net": -13614,
+      "options_net": -77516,
+      "magnitude": 13614,
+      "weight": 0.45,
       "options_confirm": true
     }
   },
-  "key_factors": [],
-  "reasoning": "Neutral view due to mixed signals or lack of clear directional positioning. Low conviction due to weak signals or conflicting data points."
+  "key_factors": [
+    "FII strongly bullish (+30,786 contracts)"
+  ],
+  "reasoning": "Bullish view with partial alignment between contrarian Client signal and institutional money. Moderate conviction with reasonable position sizes but limited confirmation."
 }
