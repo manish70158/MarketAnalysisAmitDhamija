@@ -1,44 +1,42 @@
 {
-  "date": "29 DEC 2026",
-  "market_view": "BULLISH",
-  "confidence": "MEDIUM",
+  "date": "30 DEC 2026",
+  "market_view": "BEARISH",
+  "confidence": "LOW",
   "participants": {
     "Client": {
-      "stance": "BEARISH",
-      "fut_net": -9987,
-      "options_net": 153148,
-      "magnitude": 9987,
-      "weight": 0.33,
-      "options_confirm": false,
-      "contrarian_view": "BULLISH"
+      "stance": "BULLISH",
+      "fut_net": 6136,
+      "options_net": 194432,
+      "magnitude": 6136,
+      "weight": 0.2,
+      "options_confirm": true,
+      "contrarian_view": "BEARISH"
     },
     "DII": {
-      "stance": "BEARISH",
-      "fut_net": -7185,
-      "options_net": 5596,
-      "magnitude": 7185,
-      "weight": 0.24,
-      "options_confirm": false
+      "stance": "NEUTRAL",
+      "fut_net": 959,
+      "options_net": 4740,
+      "magnitude": 959,
+      "weight": 0.03,
+      "options_confirm": true
     },
     "FII": {
-      "stance": "BULLISH",
-      "fut_net": 30786,
-      "options_net": -81226,
-      "magnitude": 30786,
-      "weight": 1.0,
-      "options_confirm": false
+      "stance": "BEARISH",
+      "fut_net": -5396,
+      "options_net": -102316,
+      "magnitude": 5396,
+      "weight": 0.18,
+      "options_confirm": true
     },
     "Pro": {
-      "stance": "BEARISH",
-      "fut_net": -13614,
-      "options_net": -77516,
-      "magnitude": 13614,
-      "weight": 0.45,
-      "options_confirm": true
+      "stance": "NEUTRAL",
+      "fut_net": -1699,
+      "options_net": -96856,
+      "magnitude": 1699,
+      "weight": 0.06,
+      "options_confirm": false
     }
   },
-  "key_factors": [
-    "FII strongly bullish (+30,786 contracts)"
-  ],
-  "reasoning": "Bullish view with partial alignment between contrarian Client signal and institutional money. Moderate conviction with reasonable position sizes but limited confirmation."
+  "key_factors": [],
+  "reasoning": "Bearish view with partial alignment between contrarian Client signal and institutional money. Low conviction due to weak signals or conflicting data points."
 }

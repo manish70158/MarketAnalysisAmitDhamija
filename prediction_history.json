@@ -4396,6 +4396,49 @@
       ],
       "reasoning": "Bullish view with partial alignment between contrarian Client signal and institutional money. Moderate conviction with reasonable position sizes but limited confirmation.",
       "recorded_at": "2026-12-29T21:53:59.549197"
+    },
+    {
+      "date": "30 DEC 2026",
+      "market_view": "BEARISH",
+      "confidence": "LOW",
+      "participants": {
+        "Client": {
+          "stance": "BULLISH",
+          "fut_net": 6136,
+          "options_net": 194432,
+          "magnitude": 6136,
+          "weight": 0.2,
+          "options_confirm": true,
+          "contrarian_view": "BEARISH"
+        },
+        "DII": {
+          "stance": "NEUTRAL",
+          "fut_net": 959,
+          "options_net": 4740,
+          "magnitude": 959,
+          "weight": 0.03,
+          "options_confirm": true
+        },
+        "FII": {
+          "stance": "BEARISH",
+          "fut_net": -5396,
+          "options_net": -102316,
+          "magnitude": 5396,
+          "weight": 0.18,
+          "options_confirm": true
+        },
+        "Pro": {
+          "stance": "NEUTRAL",
+          "fut_net": -1699,
+          "options_net": -96856,
+          "magnitude": 1699,
+          "weight": 0.06,
+          "options_confirm": false
+        }
+      },
+      "key_factors": [],
+      "reasoning": "Bearish view with partial alignment between contrarian Client signal and institutional money. Low conviction due to weak signals or conflicting data points.",
+      "recorded_at": "2026-12-30T21:35:26.027028"
     }
   ],
   "metadata": {
