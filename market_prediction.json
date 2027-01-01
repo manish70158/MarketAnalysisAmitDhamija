@@ -1,40 +1,40 @@
 {
-  "date": "31 DEC 2026",
+  "date": "01 JAN 2027",
   "market_view": "NEUTRAL",
   "confidence": "LOW",
   "participants": {
     "Client": {
       "stance": "NEUTRAL",
-      "fut_net": -1193,
-      "options_net": -266429,
-      "magnitude": 1193,
-      "weight": 0.04,
+      "fut_net": -2932,
+      "options_net": -111678,
+      "magnitude": 2932,
+      "weight": 0.1,
       "options_confirm": false,
       "contrarian_view": "NEUTRAL"
     },
     "DII": {
       "stance": "NEUTRAL",
-      "fut_net": 2868,
-      "options_net": -6980,
-      "magnitude": 2868,
-      "weight": 0.1,
-      "options_confirm": false
+      "fut_net": 515,
+      "options_net": -147,
+      "magnitude": 515,
+      "weight": 0.02,
+      "options_confirm": true
     },
     "FII": {
-      "stance": "BEARISH",
-      "fut_net": -8876,
-      "options_net": 92381,
-      "magnitude": 8876,
-      "weight": 0.3,
+      "stance": "NEUTRAL",
+      "fut_net": -1873,
+      "options_net": 88114,
+      "magnitude": 1873,
+      "weight": 0.06,
       "options_confirm": false
     },
     "Pro": {
-      "stance": "BULLISH",
-      "fut_net": 7201,
-      "options_net": 181027,
-      "magnitude": 7201,
-      "weight": 0.24,
-      "options_confirm": true
+      "stance": "NEUTRAL",
+      "fut_net": 4290,
+      "options_net": 23711,
+      "magnitude": 4290,
+      "weight": 0.14,
+      "options_confirm": false
     }
   },
   "key_factors": [],
